@@ -1,3 +1,4 @@
+import utils.session
 import random 
 ran_Num = random.randint(0, 2)
 
